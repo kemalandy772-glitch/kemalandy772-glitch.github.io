@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kemalandy772-glitch.github.io/sitemap.xml
